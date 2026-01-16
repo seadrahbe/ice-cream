@@ -1,0 +1,58 @@
+*{
+    box-sizing: border-box;
+}
+h1{
+    text-align: center;
+}
+form{
+    padding: 0;
+    margin: 0;
+    width: 700px;
+}
+body{
+    margin-left: auto;
+    margin-right: auto;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+main{
+    background-color: white;
+    width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 1rem 2rem 1rem;
+}
+
+legend{
+    color: green;
+    text-align: center;
+    font-weight: bold;
+}
+label{
+    display: block;
+    padding-bottom: .2rem;
+    margin-top: 1rem;
+}
+input[type="text"] {
+    border: gray 1px solid;
+}
+
+.cone-type {
+    display: inline;
+}
+
+input[type="text"], textarea, select {
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: .75rem;
+}
+
+button{
+    background-color: green;
+    width: 700px;
+    font-size: 24px;
+    border-radius: 5px;
+    color: white;
+    text-align: center;
+    border: none;
+}
